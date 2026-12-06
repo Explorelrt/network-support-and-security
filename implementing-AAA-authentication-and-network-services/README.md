@@ -36,9 +36,8 @@ The lab focuses on implementing AAA (Authentication, Authorization, and Accounti
 | soia | cisco123 | RWDNL (Read, Write, Delete, Rename, List) |
 | ava | cisco321 | RWDNL (Read, Write, Delete, Rename, List) |
 | mia | cisco123 | RWNL (Read, Write, Rename, List) |
-## Project Implementation
 
-### Configure and Use AAA Authentication Credentials
+## Configure and Use AAA Authentication Credentials
 - Configure user accounts on the AAA-RADIUS server.
 <img alt="04-AAA-server" src="https://raw.githubusercontent.com/Explorelrt/network-support-and-security/main/implementing-AAA-authentication-and-network-services/screenshots/04-AAA-server.png" />
 
@@ -48,7 +47,7 @@ The lab focuses on implementing AAA (Authentication, Authorization, and Accounti
 - Configure wireless authentication on HQ-Laptop-2.
 <img alt="06-authenticate-HQ-Laptop-2" src="https://raw.githubusercontent.com/Explorelrt/network-support-and-security/main/implementing-AAA-authentication-and-network-services/screenshots/06-authenticate-HQ-Laptop-2.png" />
 
-### Configure and Use Email Services
+## Configure and Use Email Services
 - Activate email services and configure email user accounts.
 <img alt="07-email-services" src="https://raw.githubusercontent.com/Explorelrt/network-support-and-security/main/implementing-AAA-authentication-and-network-services/screenshots/07-email-services.png" />
 
@@ -59,7 +58,7 @@ The lab focuses on implementing AAA (Authentication, Authorization, and Accounti
 <img alt="09-email-sent" src="https://raw.githubusercontent.com/Explorelrt/network-support-and-security/main/implementing-AAA-authentication-and-network-services/screenshots/09-email-sent.png" />
 <img alt="10-email-received" src="https://raw.githubusercontent.com/Explorelrt/network-support-and-security/main/implementing-AAA-authentication-and-network-services/screenshots/10-email-received.png" />
 
-### Configure and Use FTP Services
+## Configure and Use FTP Services
 - Activate the FTP service.
 <img alt="11-FTP-service" src="https://raw.githubusercontent.com/Explorelrt/network-support-and-security/main/implementing-AAA-authentication-and-network-services/screenshots/11-FTP-service.png" />
 
